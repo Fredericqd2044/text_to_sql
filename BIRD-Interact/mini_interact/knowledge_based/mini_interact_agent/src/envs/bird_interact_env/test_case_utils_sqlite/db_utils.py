@@ -35,10 +35,23 @@ def perform_query_on_sqlite_databases(query, db_path, conn=None, query_timeout=3
     try:
         
         start_time = time.time()
-        cursor.execute(query)
-        
+        # [course-project fix] enforce query_timeout on execution time. sqlite3's connect(timeout=)
+        # and busy_timeout only bound lock waits, so a runaway query (e.g. accidental cross join)
+        # could run forever and stall the whole batch. The progress handler aborts it instead.
+        deadline = start_time + query_timeout
+        conn.set_progress_handler(lambda: 1 if time.time() > deadline else 0, 100000)
+        try:
+            cursor.execute(query)
+            if lower_q.startswith(('select', 'with')):
+                result = cursor.fetchall()
+        except sqlite3.OperationalError as e:
+            if "interrupted" in str(e).lower():
+                raise sqlite3.OperationalError(f"query timeout: execution exceeded {query_timeout} s and was aborted")
+            raise
+        finally:
+            conn.set_progress_handler(None, 0)
+
         if lower_q.startswith(('select', 'with')):
-            result = cursor.fetchall()
             if result and len(result) > MAX_ROWS:
                 result = result[:MAX_ROWS]
         else:

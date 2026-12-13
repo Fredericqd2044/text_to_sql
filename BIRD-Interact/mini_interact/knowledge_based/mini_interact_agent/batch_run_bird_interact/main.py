@@ -227,7 +227,12 @@ def load_progress(output_path: str) -> Optional[List[SampleStatus]]:
                         force_submit=item.get('force_submit', False),
                         successful_phase1_sql=item.get('successful_phase1_sql'),
                         pool=item.get('pool'),  # [PLANPOOL]
-                        pool_question_id=item.get('pool_question_id')
+                        pool_question_id=item.get('pool_question_id'),
+                        # [HARNESS-FIXES] restore fix state on --resume
+                        last_ok_sql=item.get('last_ok_sql'),
+                        empty_bounced=item.get('empty_bounced', False),
+                        low_budget_warned=item.get('low_budget_warned', False),
+                        harness_events=item.get('harness_events', [])
                     )
                     all_statuses.append(status)
                 except Exception as e:
