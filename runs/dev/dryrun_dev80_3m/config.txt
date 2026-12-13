@@ -1,0 +1,10 @@
+exp=dryrun_dev80_3m split=dev
+source=mini_interact_dev.jsonl sha256=850064bc37757f99a35fc5d723459396028eb113b6043cad74d760c20839a04f
+selection=splits/dev_all80.txt subset_sha256=850064bc37757f99a35fc5d723459396028eb113b6043cad74d760c20839a04f
+code_tag=planpool-opt-v1 commit=d33c3769212d3b9628c3b5b0678516b071735146
+agent=openrouter/qwen/qwen3.5-9b (thinking disabled)  user=openrouter/openai/gpt-6-luna
+user_sim=encoder_decoder v2 (clear query: record 'query' if present, else amb_user_query fallback)
+patience=6 max_turns=60 threads=4 methods=baseline planpool planpool_v1 sequential=0
+dbs=alien archeology crypto disaster gaming insider museum vaccine
+started=2026-12-12T22:39:36Z
+finished=2026-12-12T22:40:12Z

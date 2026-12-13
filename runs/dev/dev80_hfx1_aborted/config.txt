@@ -1,0 +1,10 @@
+exp=dev80_hfx1 split=dev
+source=mini_interact_dev.jsonl sha256=850064bc37757f99a35fc5d723459396028eb113b6043cad74d760c20839a04f
+selection=<all> subset_sha256=850064bc37757f99a35fc5d723459396028eb113b6043cad74d760c20839a04f
+code_tag=harness-fixes-v1 commit=9578b6cfa954de57e332eed2d77ce1a041c1da70
+agent=openrouter/qwen/qwen3.5-9b (thinking disabled)  user=openrouter/openai/gpt-6-luna
+user_sim=encoder_decoder v2 (clear query: record 'query' if present, else amb_user_query fallback)
+harness_fixes=1
+patience=6 max_turns=60 threads=4 methods=baseline planpool planpool_v1 sequential=0
+dbs=alien archeology crypto disaster gaming insider museum vaccine
+started=2026-12-13T04:51:21Z

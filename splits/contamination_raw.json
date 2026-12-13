@@ -1,0 +1,96 @@
+{
+ "selfgt_vs_official": {
+  "alien_1": [
+   "dev",
+   false
+  ],
+  "alien_2": [
+   "dev",
+   false
+  ],
+  "alien_8": [
+   "dev",
+   true
+  ],
+  "credit_3": [
+   "test",
+   false
+  ],
+  "polar_7": [
+   "test",
+   true
+  ],
+  "credit_1": [
+   "test",
+   true
+  ],
+  "crypto_1": [
+   "dev",
+   true
+  ],
+  "cybermarket_1": [
+   "test",
+   true
+  ],
+  "disaster_1": [
+   "dev",
+   true
+  ],
+  "virtual_1": [
+   "test",
+   true
+  ],
+  "credit_4": [
+   "test",
+   true
+  ],
+  "cross_db_2": [
+   "test",
+   true
+  ],
+  "disaster_2": [
+   "dev",
+   true
+  ],
+  "cross_db_1": [
+   "test",
+   false
+  ],
+  "archeology_3": [
+   "dev",
+   true
+  ],
+  "cross_db_3": [
+   "test",
+   true
+  ],
+  "crypto_5": [
+   "dev",
+   true
+  ]
+ },
+ "agent_runs": {
+  "alien_1": [
+   "dev",
+   [
+    "baseline_one_20261212_145024_idx0"
+   ]
+  ],
+  "credit_3": [
+   "test",
+   [
+    "baseline_one_20261212_145803_idx4",
+    "baseline_one_20261212_145918_idx4",
+    "baseline_one_20261212_150056_idx4",
+    "planpool_one_20261212_151310_idx4"
+   ]
+  ],
+  "polar_7": [
+   "test",
+   [
+    "baseline_one_20261212_150205_idx3",
+    "planpool_one_20261212_151408_idx3"
+   ]
+  ]
+ }
+}

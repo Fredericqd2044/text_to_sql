@@ -1,0 +1,8 @@
+exp=_dryrun_fake_batch
+dataset=mini_interact_selfgt17.jsonl sha256=33022b2344aa6ff6be57c4fc68cae45bb19a50cab3b3b53d93a80a12e509fec6
+code_tag=planpool-impl-v1 commit=b00b4486e52b6e3b544350c25ea4163ba4a55afd
+agent=openrouter/qwen/qwen3.5-9b (thinking disabled)  user=openrouter/openai/gpt-6-luna
+user_sim=encoder_decoder v2  patience=6  max_turns=60  threads=4  start=0 limit=0
+methods=baseline planpool  dbs=alien archeology credit cross_db crypto cybermarket disaster polar virtual
+started=2026-12-12T20:33:32Z
+finished=2026-12-12T20:33:40Z

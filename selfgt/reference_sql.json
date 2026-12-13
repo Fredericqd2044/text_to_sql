@@ -1,0 +1,47 @@
+{
+  "_notice": "SELF-ANNOTATED reference SQL for the NLP course project. NOT the official BIRD Mini-Interact ground truth. Built from: Mini-Interact annotation sql_snippets + alien KB definitions + LiveSQLBench-base-lite-sqlite clear `query` (same instance_id) + alien schema.",
+  "alien_1": {
+    "confidence": "high",
+    "notes": "Weather condition = observatories.weathprofile (LSB clear query says 'weather condition'). SNQI from KB 0 / snippet. Analyzable = SNQI > 0 (KB 50). Median via window functions (SQLite has no MEDIAN); even counts average the two middle values. ORDER BY avg DESC per sort-ambiguity snippet.",
+    "sql": "WITH sq AS (SELECT o.weathprofile, s.snrratio - 0.1 * ABS(s.noisefloordbm) AS snqi FROM signals s JOIN telescopes t ON s.telescref = t.telescregistry JOIN observatories o ON t.observstation = o.observstation), ranked AS (SELECT weathprofile, snqi, ROW_NUMBER() OVER (PARTITION BY weathprofile ORDER BY snqi) AS rn, COUNT(*) OVER (PARTITION BY weathprofile) AS cnt FROM sq), med AS (SELECT weathprofile, AVG(snqi) AS median_snqi FROM ranked WHERE rn IN ((cnt + 1) / 2, (cnt + 2) / 2) GROUP BY weathprofile) SELECT sq.weathprofile, AVG(sq.snqi) AS avg_snqi, med.median_snqi, SUM(CASE WHEN sq.snqi > 0 THEN 1 ELSE 0 END) AS analyzable_signals FROM sq JOIN med ON sq.weathprofile = med.weathprofile GROUP BY sq.weathprofile ORDER BY avg_snqi DESC",
+    "status": "validated"
+  },
+  "alien_2": {
+    "confidence": "high",
+    "notes": "TOLS Category (KB 52) using TOLS formula exactly as the annotation snippet (incl. AnomScore/10). BFR uses 1000000.0 as in snippet. Population std-dev formula from snippet. Columns: category, count, avg BFR, stddev.",
+    "sql": "SELECT CASE WHEN p.techsigprob * (1 - p.natsrcprob) * p.sigunique * (0.5 + p.anomscore / 10) < 0.25 THEN 'Low' WHEN p.techsigprob * (1 - p.natsrcprob) * p.sigunique * (0.5 + p.anomscore / 10) < 0.75 THEN 'Medium' ELSE 'High' END AS tol_category, COUNT(*) AS signal_count, AVG(s.bwhz / (s.centerfreqmhz * 1000000.0)) AS avg_bfr, SQRT(AVG(p.anomscore * p.anomscore) - AVG(p.anomscore) * AVG(p.anomscore)) AS anomaly_stddev FROM signals s JOIN signalprobabilities p ON p.signalref = s.signalregistry GROUP BY tol_category",
+    "status": "validated"
+  },
+  "alien_3": {
+    "confidence": "medium",
+    "notes": "observatories has one row per station, so per-observatory AVG(LIF) is that station's LIF and the event count is 0/1. Snippets use alias o (observatories) only, so no join to signals. LIF uses 180.0 per KA snippet. Ties in avg_lif could make ordered comparison fragile.",
+    "sql": "SELECT o.observstation, o.lunarstage, AVG((1 - o.lunardistdeg / 180.0) * (1 - o.atmostransparency)) AS avg_lif, SUM(CASE WHEN (1 - o.lunardistdeg / 180.0) * (1 - o.atmostransparency) > 0.5 THEN 1 ELSE 0 END) AS high_lunar_interference_events FROM observatories o GROUP BY o.observstation, o.lunarstage ORDER BY avg_lif DESC",
+    "status": "excluded",
+    "exclusion_reason": "order=True but many tied sort keys after 2-dp rounding (alien_3: 876, alien_4: 97); a semantically correct agent SQL could fail on tie order."
+  },
+  "alien_4": {
+    "confidence": "medium",
+    "notes": "Technosignature filter exactly as the 'candidate signals' snippet (omits KB 10's InfoDense > 0.8, which the annotation does not include). Per observatory via telescopes. Percentage of all technosignatures = 100.0 * station count / total. Ranked by count DESC; tie order among equal counts is engine-dependent.",
+    "sql": "WITH ts AS (SELECT t.observstation, p.techsigprob * (1 - p.natsrcprob) * p.sigunique * (0.5 + p.anomscore / 10) AS tols, s.bwhz / (s.centerfreqmhz * 1000000) AS bfr FROM signals s JOIN signalprobabilities p ON p.signalref = s.signalregistry JOIN telescopes t ON s.telescref = t.telescregistry WHERE p.techsigprob > 0.7 AND p.natsrcprob < 0.3 AND p.artsrcprob < 50 AND s.bwhz / (s.centerfreqmhz * 1000000) < 0.001) SELECT observstation, COUNT(*) AS potential_tech_signals, AVG(tols) AS avg_tols, AVG(bfr) AS avg_bfr, 100.0 * COUNT(*) / (SELECT COUNT(*) FROM ts) AS pct_of_all FROM ts GROUP BY observstation ORDER BY potential_tech_signals DESC",
+    "status": "excluded",
+    "exclusion_reason": "order=True but many tied sort keys after 2-dp rounding (alien_3: 876, alien_4: 97); a semantically correct agent SQL could fail on tie order."
+  },
+  "alien_8": {
+    "confidence": "high",
+    "notes": "Filter exactly as 'narrowband profiles' snippet (BFR < 0.001 AND drift < 1.0). NTM classification CASE exactly as KA snippet (KB 15/39). Columns: id, center freq, drift, BFR, class. Unordered comparison.",
+    "sql": "SELECT s.signalregistry, s.centerfreqmhz, s.freqdrifthzs, s.bwhz / (s.centerfreqmhz * 1000000.0) AS bfr, CASE WHEN (s.bwhz / (s.centerfreqmhz * 1000000.0)) < 0.0001 AND s.freqdrifthzs < 0.1 THEN 'Strong NTM' WHEN (s.bwhz / (s.centerfreqmhz * 1000000.0)) < 0.0005 AND s.freqdrifthzs < 0.5 THEN 'Moderate NTM' ELSE 'Not NTM' END AS ntm_classification FROM signals s WHERE (s.bwhz / (s.centerfreqmhz * 1000000.0)) < 0.001 AND s.freqdrifthzs < 1.0",
+    "status": "validated"
+  },
+  "credit_3": {
+    "status": "validated",
+    "confidence": "medium",
+    "notes": "Investment Focused (KB 15 / snippet); investport/investexp from JSON bank_and_transactions.chaninvdatablock.invcluster. Customer ID = core_record.clientref (column meaning: 'referencing the customer ID'); coreregistry/expemplref identify the core record, not the customer. v1 used expemplref; corrected after a baseline trace prompted re-checking column meanings. ID column choice not confirmable without official GT.",
+    "sql": "SELECT c.clientref, e.investamt, e.totassets FROM core_record c JOIN expenses_and_assets e ON e.expemplref = c.coreregistry JOIN bank_and_transactions b ON b.bankexpref = e.expemplref WHERE (json_extract(b.chaninvdatablock, '$.invcluster.investport') = 'Moderate' OR json_extract(b.chaninvdatablock, '$.invcluster.investport') = 'Aggressive') AND json_extract(b.chaninvdatablock, '$.invcluster.investexp') = 'Extensive' AND e.investamt > 0.3 * e.totassets"
+  },
+  "polar_7": {
+    "status": "validated",
+    "confidence": "high",
+    "notes": "ESI CASE exactly as KA snippet (KB 2). Every powerbattery row is a power device (pwrbatteqref unique, 1000 rows). Columns: equipment ref, efficiency %, power source, ESI.",
+    "sql": "SELECT pwrbatteqref, energyefficiencypercent, powersource, CASE WHEN powersource IN ('Solar', 'Wind') THEN energyefficiencypercent * 1.5 WHEN powersource = 'Hybrid' THEN energyefficiencypercent * 1.2 WHEN powersource = 'Battery' THEN energyefficiencypercent * 1.0 WHEN powersource = 'Diesel' THEN energyefficiencypercent * 0.7 ELSE 0 END AS esi FROM powerbattery"
+  }
+}

@@ -1,0 +1,132 @@
+{
+ "credit_1": {
+  "rows": 10,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "limit 10: cutoff tie=False",
+  "order": true,
+  "valid": true
+ },
+ "crypto_1": {
+  "rows": 1,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "limit 1: cutoff tie=False",
+  "order": true,
+  "valid": true
+ },
+ "cybermarket_1": {
+  "rows": 31,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "exact tied sort keys between differing rows: 0",
+  "order": true,
+  "valid": true
+ },
+ "disaster_1": {
+  "rows": 999,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "exact tied sort keys between differing rows: 0",
+  "order": true,
+  "valid": true
+ },
+ "virtual_1": {
+  "rows": 6,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "exact tied sort keys between differing rows: 0",
+  "order": true,
+  "valid": true
+ },
+ "credit_4": {
+  "rows": 5,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "n/a",
+  "order": false,
+  "valid": true
+ },
+ "cross_db_2": {
+  "rows": 3,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "exact tied sort keys between differing rows: 0",
+  "order": true,
+  "valid": true
+ },
+ "disaster_2": {
+  "rows": 999,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "exact tied sort keys between differing rows: 0",
+  "order": true,
+  "valid": true
+ },
+ "cross_db_1": {
+  "rows": 5,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "limit 5: cutoff tie=False",
+  "order": true,
+  "valid": true
+ },
+ "archeology_3": {
+  "rows": 942,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "n/a",
+  "order": false,
+  "valid": true
+ },
+ "cross_db_3": {
+  "rows": 10,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "limit 10: cutoff tie=False",
+  "order": true,
+  "valid": true
+ },
+ "crypto_5": {
+  "rows": 1,
+  "independent_match": true,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "n/a",
+  "order": false,
+  "valid": true
+ },
+ "disaster_3": {
+  "rows": 999,
+  "independent_match": false,
+  "evaluator_self_pass": true,
+  "wrong_variant_rejected": true,
+  "deterministic": true,
+  "determinism_note": "exact tied sort keys between differing rows: 0",
+  "order": true,
+  "valid": false
+ }
+}

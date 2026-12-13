@@ -1,0 +1,10 @@
+alien_4
+archeology_4
+crypto_4
+disaster_10
+gaming_2
+insider_8
+museum_8
+vaccine_6
+insider_5
+museum_4

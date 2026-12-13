@@ -1,0 +1,15 @@
+.env
+.env.*
+.venv/
+runs/
+data/
+__pycache__/
+!runs/
+runs/**
+!runs/*/
+!runs/*/*/
+!runs/**/*.md
+!runs/**/*.csv
+!runs/**/config.txt
+*.bundle
+BIRD-Interact.git.bak/

@@ -1,0 +1,3616 @@
+{
+ "alien_1": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "alien",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 136,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 11
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 2,
+   "group_by": 1,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 16,
+   "set_ops": 0,
+   "subqueries": 3,
+   "tokens": 103,
+   "windows": 2
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "alien_10": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "alien",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 136,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 11
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 0,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 0,
+  "noncritical_types": {},
+  "pilot10": false,
+  "sql": {
+   "case": 2,
+   "ctes": 2,
+   "group_by": 1,
+   "joins": 3,
+   "json_ops": 0,
+   "score": 21,
+   "set_ops": 2,
+   "subqueries": 5,
+   "tokens": 215,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "alien_2": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "alien",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 136,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 11
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 4,
+  "n_knowledge": 1,
+  "n_masked": 3,
+  "n_noncritical": 0,
+  "noncritical_types": {},
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 0,
+   "group_by": 1,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 3,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 76,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "alien_3": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "alien",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 136,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 11
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 1,
+   "joins": 0,
+   "json_ops": 0,
+   "score": 1,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 45,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "alien_4": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "alien",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 136,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 11
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 3,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": true,
+  "sql": {
+   "case": 0,
+   "ctes": 1,
+   "group_by": 1,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 8,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 112,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "alien_5": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1,
+   "semantic_ambiguity": 2
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "alien",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 136,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 11
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 5,
+  "n_critical": 4,
+  "n_formula_items": 4,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "null_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 2,
+   "ctes": 0,
+   "group_by": 1,
+   "joins": 0,
+   "json_ops": 0,
+   "score": 4,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 100,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "alien_6": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "alien",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 136,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 11
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 4,
+  "n_knowledge": 1,
+  "n_masked": 3,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 1,
+   "group_by": 1,
+   "joins": 4,
+   "json_ops": 0,
+   "score": 10,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 147,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "alien_7": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 2,
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "alien",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 136,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 11
+  },
+  "evaluation_flags": [
+   "single_row_result"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 5,
+  "n_critical": 4,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 3,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "decimal_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 0,
+   "group_by": 1,
+   "joins": 0,
+   "json_ops": 0,
+   "score": 3,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 90,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "alien_8": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "alien",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 136,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 11
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 0,
+  "noncritical_types": {},
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 0,
+   "json_ops": 0,
+   "score": 1,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 67,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "alien_9": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "alien",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 136,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 11
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 8,
+   "ctes": 2,
+   "group_by": 0,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 13,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 206,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "archeology_1": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "archeology",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 151,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 2,
+  "n_critical": 1,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 0,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 1,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 3,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 77,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "archeology_10": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "archeology",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 151,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "join_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 2,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 13,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 119,
+   "windows": 2
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "archeology_2": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 2
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "archeology",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 151,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 0,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "join_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 2,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 44,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "archeology_3": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 2
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "archeology",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 151,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 5,
+  "n_critical": 4,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "decimal_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 1,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 2,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 58,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "archeology_4": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "archeology",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 151,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "decimal_ambiguity": 1
+  },
+  "pilot10": true,
+  "sql": {
+   "case": 1,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 2,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 90,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "archeology_5": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "archeology",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 151,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 3,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "null_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 7,
+   "joins": 13,
+   "json_ops": 0,
+   "score": 31,
+   "set_ops": 0,
+   "subqueries": 7,
+   "tokens": 455,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "archeology_6": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "archeology",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 151,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 3,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "join_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 5,
+   "ctes": 1,
+   "group_by": 1,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 10,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 202,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "archeology_7": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 2,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "archeology",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 151,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 1,
+   "group_by": 1,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 9,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 148,
+   "windows": 1
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "archeology_8": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "semantic_ambiguity": 2
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "archeology",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 151,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 8,
+  "noncritical_types": {
+   "decimal_ambiguity": 5,
+   "join_ambiguity": 1,
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 2,
+   "ctes": 0,
+   "group_by": 1,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 6,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 171,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "archeology_9": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "archeology",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 151,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 4,
+  "n_critical": 2,
+  "n_formula_items": 4,
+  "n_knowledge": 2,
+  "n_masked": 1,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "join_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 2,
+   "ctes": 2,
+   "group_by": 1,
+   "joins": 4,
+   "json_ops": 0,
+   "score": 14,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 145,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "crypto_1": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "crypto",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 89,
+   "foreign_keys": 9,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "order_sensitive",
+   "single_row_result"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 1,
+  "n_critical": 1,
+  "n_formula_items": 1,
+  "n_knowledge": 0,
+  "n_masked": 1,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 0,
+   "json_ops": 10,
+   "score": 6,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 50,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "crypto_10": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "crypto",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 89,
+   "foreign_keys": 9,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 0,
+  "noncritical_types": {},
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 5,
+   "score": 6,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 59,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "crypto_2": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "crypto",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 89,
+   "foreign_keys": 9,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 2,
+  "n_critical": 2,
+  "n_formula_items": 1,
+  "n_knowledge": 0,
+  "n_masked": 1,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 6,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 51,
+   "windows": 1
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "crypto_3": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "schema_linking_ambiguity": 1,
+   "semantic_ambiguity": 2
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "crypto",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 89,
+   "foreign_keys": 9,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 0,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "join_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 2,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 1,
+   "score": 8,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 50,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "crypto_4": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "lexical_ambiguity": 1,
+   "schema_linking_ambiguity": 2
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "crypto",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 89,
+   "foreign_keys": 9,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 4,
+  "n_critical": 4,
+  "n_formula_items": 1,
+  "n_knowledge": 0,
+  "n_masked": 1,
+  "n_noncritical": 0,
+  "noncritical_types": {},
+  "pilot10": true,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 2,
+   "json_ops": 4,
+   "score": 5,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 54,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "crypto_5": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "crypto",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 89,
+   "foreign_keys": 9,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "single_row_result"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "null_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 3,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 0,
+   "json_ops": 0,
+   "score": 6,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 48,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "crypto_6": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "lexical_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "crypto",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 89,
+   "foreign_keys": 9,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 2,
+  "n_critical": 2,
+  "n_formula_items": 1,
+  "n_knowledge": 0,
+  "n_masked": 1,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 2,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 12,
+   "score": 14,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 89,
+   "windows": 2
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "crypto_7": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 3,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "crypto",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 89,
+   "foreign_keys": 9,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 5,
+  "n_critical": 4,
+  "n_formula_items": 4,
+  "n_knowledge": 1,
+  "n_masked": 3,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 2,
+   "ctes": 2,
+   "group_by": 1,
+   "joins": 1,
+   "json_ops": 14,
+   "score": 21,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 227,
+   "windows": 3
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "crypto_8": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "crypto",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 89,
+   "foreign_keys": 9,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 3,
+  "n_formula_items": 1,
+  "n_knowledge": 0,
+  "n_masked": 2,
+  "n_noncritical": 0,
+  "noncritical_types": {},
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 2,
+   "json_ops": 4,
+   "score": 8,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 64,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "crypto_9": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "crypto",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 89,
+   "foreign_keys": 9,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 2,
+  "n_critical": 2,
+  "n_formula_items": 1,
+  "n_knowledge": 0,
+  "n_masked": 1,
+  "n_noncritical": 0,
+  "noncritical_types": {},
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 0,
+   "json_ops": 8,
+   "score": 7,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 57,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "disaster_1": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 3
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "disaster",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 123,
+   "foreign_keys": 17,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 4,
+  "n_knowledge": 1,
+  "n_masked": 4,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 0,
+   "json_ops": 0,
+   "score": 1,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 53,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "disaster_10": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "disaster",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 123,
+   "foreign_keys": 17,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": true,
+  "sql": {
+   "case": 2,
+   "ctes": 2,
+   "group_by": 0,
+   "joins": 3,
+   "json_ops": 2,
+   "score": 14,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 155,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "disaster_2": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "disaster",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 123,
+   "foreign_keys": 17,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 3,
+   "json_ops": 0,
+   "score": 7,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 92,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "disaster_3": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "disaster",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 123,
+   "foreign_keys": 17,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 2,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 78,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "disaster_4": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "disaster",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 123,
+   "foreign_keys": 17,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 1,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 47,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "disaster_5": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "disaster",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 123,
+   "foreign_keys": 17,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 3,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 2,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 66,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "disaster_6": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "disaster",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 123,
+   "foreign_keys": 17,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 2,
+  "n_critical": 1,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 3,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 73,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "disaster_7": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "disaster",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 123,
+   "foreign_keys": 17,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 1,
+  "n_formula_items": 3,
+  "n_knowledge": 2,
+  "n_masked": 3,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 3,
+   "ctes": 2,
+   "group_by": 0,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 14,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 197,
+   "windows": 1
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "disaster_8": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "disaster",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 123,
+   "foreign_keys": 17,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 3,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 78,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "disaster_9": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "disaster",
+  "db_bin": "medium(10-11)",
+  "db_features": {
+   "columns": 123,
+   "foreign_keys": 17,
+   "json_columns": 0,
+   "tables": 10
+  },
+  "evaluation_flags": [
+   "known_defect"
+  ],
+  "gt_evaluable": false,
+  "high_level": true,
+  "n_ambiguity": 2,
+  "n_critical": 1,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "decimal_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 2,
+   "json_ops": 4,
+   "score": 5,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 51,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "gaming_1": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "gaming",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 160,
+   "foreign_keys": 12,
+   "json_columns": 0,
+   "tables": 8
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 2,
+  "n_critical": 1,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 2,
+   "group_by": 0,
+   "joins": 5,
+   "json_ops": 0,
+   "score": 13,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 170,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "gaming_10": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "gaming",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 160,
+   "foreign_keys": 12,
+   "json_columns": 0,
+   "tables": 8
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 3,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 2,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 3,
+   "json_ops": 0,
+   "score": 8,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 142,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "gaming_2": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "gaming",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 160,
+   "foreign_keys": 12,
+   "json_columns": 0,
+   "tables": 8
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": true,
+  "sql": {
+   "case": 1,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 8,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 116,
+   "windows": 1
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "gaming_3": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "gaming",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 160,
+   "foreign_keys": 12,
+   "json_columns": 0,
+   "tables": 8
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "decimal_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 3,
+   "json_ops": 0,
+   "score": 8,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 137,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "gaming_4": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "gaming",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 160,
+   "foreign_keys": 12,
+   "json_columns": 0,
+   "tables": 8
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 2,
+  "n_critical": 1,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 1,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 42,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "gaming_5": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "gaming",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 160,
+   "foreign_keys": 12,
+   "json_columns": 0,
+   "tables": 8
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "decimal_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 1,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 69,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "gaming_6": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "gaming",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 160,
+   "foreign_keys": 12,
+   "json_columns": 0,
+   "tables": 8
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 2,
+   "group_by": 0,
+   "joins": 3,
+   "json_ops": 0,
+   "score": 11,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 136,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "gaming_7": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "gaming",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 160,
+   "foreign_keys": 12,
+   "json_columns": 0,
+   "tables": 8
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 2,
+  "n_critical": 1,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "decimal_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 6,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 0,
+   "json_ops": 0,
+   "score": 8,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 247,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "gaming_8": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 3
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "gaming",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 160,
+   "foreign_keys": 12,
+   "json_columns": 0,
+   "tables": 8
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 4,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 5,
+   "group_by": 0,
+   "joins": 9,
+   "json_ops": 0,
+   "score": 26,
+   "set_ops": 0,
+   "subqueries": 5,
+   "tokens": 267,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "gaming_9": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "gaming",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 160,
+   "foreign_keys": 12,
+   "json_columns": 0,
+   "tables": 8
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 1,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 67,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "insider_1": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "insider",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 105,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "gt_fails_own_evaluator",
+   "time_dependent_gt"
+  ],
+  "gt_evaluable": false,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 3,
+  "n_formula_items": 0,
+  "n_knowledge": 0,
+  "n_masked": 1,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "distinct_ambiguity": 1,
+   "join_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 3,
+   "group_by": 0,
+   "joins": 3,
+   "json_ops": 2,
+   "score": 15,
+   "set_ops": 0,
+   "subqueries": 3,
+   "tokens": 101,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "insider_10": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "insider",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 105,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 2,
+  "n_formula_items": 3,
+  "n_knowledge": 2,
+  "n_masked": 3,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "decimal_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 2,
+   "ctes": 3,
+   "group_by": 1,
+   "joins": 1,
+   "json_ops": 8,
+   "score": 17,
+   "set_ops": 0,
+   "subqueries": 3,
+   "tokens": 165,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "insider_2": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "insider",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 105,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "single_row_result"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 6,
+  "n_critical": 3,
+  "n_formula_items": 2,
+  "n_knowledge": 3,
+  "n_masked": 3,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "join_ambiguity": 1,
+   "null_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 4,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 14,
+   "set_ops": 0,
+   "subqueries": 4,
+   "tokens": 103,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "insider_3": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "insider",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 105,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 2,
+  "n_formula_items": 4,
+  "n_knowledge": 2,
+  "n_masked": 3,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "join_ambiguity": 1,
+   "null_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 4,
+   "group_by": 3,
+   "joins": 4,
+   "json_ops": 1,
+   "score": 22,
+   "set_ops": 0,
+   "subqueries": 4,
+   "tokens": 191,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "insider_4": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 2,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "insider",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 105,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "distinct_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 4,
+   "group_by": 0,
+   "joins": 5,
+   "json_ops": 0,
+   "score": 18,
+   "set_ops": 0,
+   "subqueries": 4,
+   "tokens": 138,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "insider_5": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "insider",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 105,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "single_row_result"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 6,
+  "n_critical": 2,
+  "n_formula_items": 3,
+  "n_knowledge": 4,
+  "n_masked": 5,
+  "n_noncritical": 4,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "distinct_ambiguity": 1,
+   "join_ambiguity": 1,
+   "null_ambiguity": 1
+  },
+  "pilot10": true,
+  "sql": {
+   "case": 0,
+   "ctes": 5,
+   "group_by": 1,
+   "joins": 2,
+   "json_ops": 4,
+   "score": 27,
+   "set_ops": 1,
+   "subqueries": 8,
+   "tokens": 186,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "insider_6": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "insider",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 105,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 2,
+   "group_by": 1,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 9,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 84,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "insider_7": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "insider",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 105,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 4,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "distinct_ambiguity": 1,
+   "join_ambiguity": 1,
+   "null_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 3,
+   "group_by": 1,
+   "joins": 2,
+   "json_ops": 2,
+   "score": 16,
+   "set_ops": 0,
+   "subqueries": 3,
+   "tokens": 107,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "insider_8": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "lexical_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "insider",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 105,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "single_row_result"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "distinct_ambiguity": 1,
+   "null_ambiguity": 1
+  },
+  "pilot10": true,
+  "sql": {
+   "case": 2,
+   "ctes": 4,
+   "group_by": 1,
+   "joins": 5,
+   "json_ops": 2,
+   "score": 23,
+   "set_ops": 0,
+   "subqueries": 4,
+   "tokens": 163,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "insider_9": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "insider",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 105,
+   "foreign_keys": 10,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 0,
+  "noncritical_types": {},
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 6,
+   "group_by": 0,
+   "joins": 3,
+   "json_ops": 4,
+   "score": 26,
+   "set_ops": 0,
+   "subqueries": 6,
+   "tokens": 154,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "museum_1": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "museum",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 185,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [
+   "single_row_result"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 0,
+  "noncritical_types": {},
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 10,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 96,
+   "windows": 2
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "museum_10": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "museum",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 185,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "join_ambiguity": 1,
+   "null_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 2,
+   "group_by": 2,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 12,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 112,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "museum_2": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "museum",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 185,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 5,
+  "n_critical": 4,
+  "n_formula_items": 4,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 3,
+   "group_by": 2,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 47,
+   "set_ops": 10,
+   "subqueries": 14,
+   "tokens": 287,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "museum_3": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "museum",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 185,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 6,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 77,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "museum_4": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "museum",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 185,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 4,
+  "n_critical": 2,
+  "n_formula_items": 4,
+  "n_knowledge": 2,
+  "n_masked": 2,
+  "n_noncritical": 1,
+  "noncritical_types": {
+   "join_ambiguity": 1
+  },
+  "pilot10": true,
+  "sql": {
+   "case": 7,
+   "ctes": 2,
+   "group_by": 2,
+   "joins": 5,
+   "json_ops": 0,
+   "score": 22,
+   "set_ops": 1,
+   "subqueries": 3,
+   "tokens": 317,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "museum_5": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "museum",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 185,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 2,
+  "n_critical": 2,
+  "n_formula_items": 1,
+  "n_knowledge": 0,
+  "n_masked": 1,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "join_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 9,
+   "ctes": 3,
+   "group_by": 1,
+   "joins": 4,
+   "json_ops": 0,
+   "score": 20,
+   "set_ops": 0,
+   "subqueries": 4,
+   "tokens": 231,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "museum_6": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "museum",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 185,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 2,
+  "n_critical": 2,
+  "n_formula_items": 0,
+  "n_knowledge": 0,
+  "n_masked": 1,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "distinct_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 0,
+   "json_ops": 0,
+   "score": 0,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 11,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "museum_7": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "museum",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 185,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 2,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 0,
+  "n_masked": 2,
+  "n_noncritical": 2,
+  "noncritical_types": {
+   "distinct_ambiguity": 1,
+   "join_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 1,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 41,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "museum_8": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "museum",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 185,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 3,
+  "n_critical": 3,
+  "n_formula_items": 0,
+  "n_knowledge": 0,
+  "n_masked": 2,
+  "n_noncritical": 0,
+  "noncritical_types": {},
+  "pilot10": true,
+  "sql": {
+   "case": 2,
+   "ctes": 0,
+   "group_by": 0,
+   "joins": 3,
+   "json_ops": 0,
+   "score": 6,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 76,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "museum_9": {
+  "ambiguity_bin": "low(<=2)",
+  "ambiguity_group": "knowledge-only",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "museum",
+  "db_bin": "large(>=12)",
+  "db_features": {
+   "columns": 185,
+   "foreign_keys": 21,
+   "json_columns": 0,
+   "tables": 14
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": true,
+  "n_ambiguity": 2,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 0,
+  "n_masked": 1,
+  "n_noncritical": 4,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "join_ambiguity": 1,
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 5,
+   "ctes": 4,
+   "group_by": 0,
+   "joins": 7,
+   "json_ops": 0,
+   "score": 25,
+   "set_ops": 0,
+   "subqueries": 5,
+   "tokens": 245,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "vaccine_1": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "vaccine",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 134,
+   "foreign_keys": 11,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "gt_fails_own_evaluator",
+   "time_dependent_gt"
+  ],
+  "gt_evaluable": false,
+  "high_level": false,
+  "n_ambiguity": 5,
+  "n_critical": 3,
+  "n_formula_items": 4,
+  "n_knowledge": 2,
+  "n_masked": 4,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "join_ambiguity": 1,
+   "null_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 2,
+   "ctes": 0,
+   "group_by": 1,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 4,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 70,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "vaccine_10": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "vaccine",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 134,
+   "foreign_keys": 11,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 2,
+   "ctes": 1,
+   "group_by": 1,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 8,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 121,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "vaccine_2": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "vaccine",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 134,
+   "foreign_keys": 11,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "gt_fails_own_evaluator",
+   "time_dependent_gt",
+   "order_sensitive"
+  ],
+  "gt_evaluable": false,
+  "high_level": false,
+  "n_ambiguity": 4,
+  "n_critical": 2,
+  "n_formula_items": 1,
+  "n_knowledge": 2,
+  "n_masked": 3,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 2,
+   "group_by": 1,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 14,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 217,
+   "windows": 1
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "vaccine_3": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "vaccine",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 134,
+   "foreign_keys": 11,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 4,
+  "n_critical": 3,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 4,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "join_ambiguity": 1,
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 2,
+   "group_by": 1,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 11,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 235,
+   "windows": 0
+  },
+  "sql_bin": "complex(>=10)"
+ },
+ "vaccine_4": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1,
+   "schema_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "vaccine",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 134,
+   "foreign_keys": 11,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 3,
+  "n_formula_items": 0,
+  "n_knowledge": 0,
+  "n_masked": 2,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "join_ambiguity": 1,
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 1,
+   "ctes": 1,
+   "group_by": 1,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 7,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 73,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "vaccine_5": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "vaccine",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 134,
+   "foreign_keys": 11,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 2,
+  "n_noncritical": 4,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "join_ambiguity": 1,
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 6,
+   "set_ops": 0,
+   "subqueries": 2,
+   "tokens": 111,
+   "windows": 0
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "vaccine_6": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "vaccine",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 134,
+   "foreign_keys": 11,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "join_ambiguity": 1,
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": true,
+  "sql": {
+   "case": 0,
+   "ctes": 0,
+   "group_by": 1,
+   "joins": 1,
+   "json_ops": 0,
+   "score": 2,
+   "set_ops": 0,
+   "subqueries": 0,
+   "tokens": 77,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ },
+ "vaccine_7": {
+  "ambiguity_bin": "mid(3)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "intent_ambiguity": 1,
+   "knowledge_linking_ambiguity": 1
+  },
+  "clarification_requirement": "0-1 formula items",
+  "db": "vaccine",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 134,
+   "foreign_keys": 11,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "time_dependent_gt",
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 3,
+  "n_critical": 2,
+  "n_formula_items": 1,
+  "n_knowledge": 1,
+  "n_masked": 1,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 0,
+   "json_ops": 0,
+   "score": 5,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 67,
+   "windows": 1
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "vaccine_8": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "intent/semantic involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 3,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": ">=3 formula items",
+  "db": "vaccine",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 134,
+   "foreign_keys": 11,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 5,
+  "n_critical": 4,
+  "n_formula_items": 3,
+  "n_knowledge": 1,
+  "n_masked": 5,
+  "n_noncritical": 4,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "join_ambiguity": 1,
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 2,
+   "json_ops": 0,
+   "score": 8,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 119,
+   "windows": 1
+  },
+  "sql_bin": "medium(5-9)"
+ },
+ "vaccine_9": {
+  "ambiguity_bin": "high(>=4)",
+  "ambiguity_group": "schema-linking involved",
+  "ambiguity_types": {
+   "knowledge_linking_ambiguity": 2,
+   "schema_linking_ambiguity": 1,
+   "semantic_ambiguity": 1
+  },
+  "clarification_requirement": "2 formula items",
+  "db": "vaccine",
+  "db_bin": "small(<=9 tables)",
+  "db_features": {
+   "columns": 134,
+   "foreign_keys": 11,
+   "json_columns": 0,
+   "tables": 7
+  },
+  "evaluation_flags": [
+   "time_dependent_gt",
+   "order_sensitive"
+  ],
+  "gt_evaluable": true,
+  "high_level": false,
+  "n_ambiguity": 5,
+  "n_critical": 4,
+  "n_formula_items": 2,
+  "n_knowledge": 1,
+  "n_masked": 4,
+  "n_noncritical": 3,
+  "noncritical_types": {
+   "decimal_ambiguity": 1,
+   "null_ambiguity": 1,
+   "sort_ambiguity": 1
+  },
+  "pilot10": false,
+  "sql": {
+   "case": 0,
+   "ctes": 1,
+   "group_by": 0,
+   "joins": 0,
+   "json_ops": 0,
+   "score": 3,
+   "set_ops": 0,
+   "subqueries": 1,
+   "tokens": 73,
+   "windows": 0
+  },
+  "sql_bin": "simple(<=4)"
+ }
+}
