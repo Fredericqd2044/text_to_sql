@@ -8,7 +8,8 @@
 #   METHODS    "baseline planpool" (default)   SEQUENTIAL=1 runs methods one after another
 #   THREADS    API parallelism inside one process (default 4)
 #   HARNESS_FIXES=1  pass --harness_fixes (shared fixes, harness_fixes.py) to every method
-#   CODE_TAG   git tag the agent code must equal (default planpool-impl-v1); tree must be clean
+#   CODE_TAG   label of the agent code version (default harness-fixes-v1)
+#   CODE_TREE  git tree hash BIRD-Interact/ must equal at HEAD (default: harness-fixes-v1 code); must be clean
 # Identical for both methods: agent/user models, user-sim mode+prompt, patience 6, max_turns 60,
 # action costs, evaluator, data. Each method gets PRIVATE copies of the SQLite DB folders
 # (main.py deletes/re-copies <db>.sqlite on every execute/submit; env actions inside one
@@ -19,7 +20,8 @@ AGENT_DIR="$ROOT/BIRD-Interact/mini_interact/knowledge_based/mini_interact_agent
 SPLIT="${SPLIT:?set SPLIT=dev|test|selfgt17}"
 METHODS="${METHODS:-baseline planpool}"
 THREADS="${THREADS:-4}"; SEQUENTIAL="${SEQUENTIAL:-0}"; SELECTION="${SELECTION:-}"
-CODE_TAG="${CODE_TAG:-planpool-impl-v1}"
+CODE_TAG="${CODE_TAG:-harness-fixes-v1}"
+CODE_TREE="${CODE_TREE:-51d69f4902c57a5fc427bfe0ffbeebe2abb15624}"
 HARNESS_FIXES="${HARNESS_FIXES:-0}"; HFX_ARG=""; [ "$HARNESS_FIXES" = "1" ] && HFX_ARG="--harness_fixes"
 EXP="${1:?usage: SPLIT=... bash run_batch.sh <EXP_NAME>}"
 EXP_DIR="$ROOT/runs/$SPLIT/$EXP"
@@ -36,9 +38,12 @@ esac
 # 1) freeze checks: dataset hashes, DB template hashes, clean tagged agent code
 ( cd "$ROOT" && shasum -a 256 -c "$SUMS" >/dev/null 2>&1 ) || { echo "dataset hash mismatch ($SUMS)"; exit 1; }
 ( cd "$ROOT" && shasum -a 256 -c checkpoints/db_templates.sha256 >/dev/null 2>&1 ) || { echo "DB template/KB hash mismatch"; exit 1; }
-( cd "$ROOT/BIRD-Interact" && git diff --quiet HEAD && [ -z "$(git status --porcelain --untracked-files=no)" ] \
-  && [ "$(git rev-parse HEAD)" = "$(git rev-parse "$CODE_TAG^{commit}")" ] ) \
-  || { echo "agent code is not the clean $CODE_TAG tag"; exit 1; }
+# BIRD-Interact/ is tracked by the outer repo (its own .git was retired to BIRD-Interact.git.bak).
+# CODE_TREE pins the exact agent code: git tree hash of BIRD-Interact/ at HEAD, which must be committed and clean.
+# 51d69f49... = harness-fixes-v1 code (identical .py files; differs only by an unused .env.example + empty README).
+( cd "$ROOT" && git diff --quiet HEAD -- BIRD-Interact && [ -z "$(git status --porcelain --untracked-files=no -- BIRD-Interact)" ] \
+  && [ "$(git rev-parse HEAD:BIRD-Interact)" = "$CODE_TREE" ] ) \
+  || { echo "agent code (BIRD-Interact/) is not the clean, pinned tree $CODE_TREE ($CODE_TAG)"; exit 1; }
 
 # 2) secrets (never echoed)
 if [ -f "$ROOT/.env" ]; then set -a; . "$ROOT/.env"; set +a; fi
@@ -64,7 +69,7 @@ cat > "$EXP_DIR/config.txt" <<CFG
 exp=$EXP split=$SPLIT
 source=$(basename "$DATASET") sha256=$(shasum -a 256 "$DATASET" | cut -d' ' -f1)
 selection=${SELECTION:-<all>} subset_sha256=$(shasum -a 256 "$SUBSET" | cut -d' ' -f1)
-code_tag=$CODE_TAG commit=$(cd "$ROOT/BIRD-Interact" && git rev-parse HEAD)
+code_tag=$CODE_TAG code_tree=$CODE_TREE repo_commit=$(cd "$ROOT" && git rev-parse HEAD)
 agent=openrouter/qwen/qwen3.5-9b (thinking disabled)  user=openrouter/openai/gpt-6-luna
 user_sim=encoder_decoder v2 (clear query: record 'query' if present, else amb_user_query fallback)
 harness_fixes=$HARNESS_FIXES
