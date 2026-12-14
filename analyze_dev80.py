@@ -21,7 +21,7 @@ if "/test/" in exp or os.path.basename(os.path.dirname(exp)) == "test":
     sys.exit("refusing: analysis of the held-out test split is not allowed here")
 PILOT = set(l.strip() for l in open(f"{ROOT}/splits/dev_pilot10.txt") if l.strip())
 rows = list(csv.DictReader(open(f"{exp}/per_sample.csv")))
-methods = [m for m in ("baseline", "planpool", "planpool_v1") if any(r["method"] == m for r in rows)]
+methods = [m for m in ("baseline", "planpool", "planpool_v1", "planpool_fixed") if any(r["method"] == m for r in rows)]
 DS = {json.loads(l)["instance_id"]: json.loads(l) for l in open(f"{exp}/dataset.jsonl")}
 ids = list(DS)
 S = {(r["method"], r["instance_id"]): r for r in rows}

@@ -9,7 +9,7 @@ if "/test/" in A + B: sys.exit("refusing: test split")
 na, nb = os.path.basename(A), os.path.basename(B)
 load = lambda d: {(r["method"], r["instance_id"]): r for r in csv.DictReader(open(f"{d}/per_sample.csv"))}
 RA, RB = load(A), load(B)
-methods = [m for m in ("baseline", "planpool", "planpool_v1") if any(k[0] == m for k in RB)]
+methods = [m for m in ("baseline", "planpool", "planpool_v1", "planpool_fixed") if any(k[0] == m for k in RB)]
 ids = sorted({k[1] for k in RB})
 ok = lambda R, m, i: R.get((m, i), {}).get("success") == "1"
 fl = lambda x: float(x) if x not in ("", None) else float("nan")
@@ -50,7 +50,7 @@ for m in methods:
     print(f"| {m} | {ka}/{n} = {ka/n:.1%} [{la:.0%}–{ha:.0%}] | {kb}/{n} = {kb/n:.1%} [{lb:.0%}–{hb:.0%}] | {100*(kb-ka)/n:+.1f} pp | {gain} | {loss} | {mcnemar(gain, loss):.3f} | [{100*lo:+.1f}, {100*hi:+.1f}] pp |")
 
 print(f"\n## Between methods within {nb}\n\n| A vs B | A only | B only | diff | McNemar p |\n|---|---|---|---|---|")
-for a, b in (("planpool", "baseline"), ("planpool_v1", "baseline"), ("planpool_v1", "planpool")):
+for a, b in (("planpool", "baseline"), ("planpool_v1", "baseline"), ("planpool_v1", "planpool"), ("planpool_fixed", "planpool"), ("planpool_fixed", "baseline"), ("planpool_v1", "planpool_fixed")):
     if a in methods and b in methods:
         g = sum(1 for i in ids if ok(RB, a, i) and not ok(RB, b, i)); l = sum(1 for i in ids if ok(RB, b, i) and not ok(RB, a, i))
         print(f"| {a} vs {b} | {g} | {l} | {100*(g-l)/len(ids):+.1f} pp | {mcnemar(g, l):.3f} |")

@@ -5,7 +5,7 @@ import json, os, sys
 exp = sys.argv[1]; only = set(sys.argv[2:])
 def short(s, n=260): s = " ".join(str(s or "").split()); return s if len(s) <= n else s[:n] + " …"
 out = {}
-for m in ("baseline", "planpool", "planpool_v1"):
+for m in ("baseline", "planpool", "planpool_v1", "planpool_fixed"):
     f = f"{exp}/{m}/results.jsonl"
     if not os.path.exists(f): continue
     for l in open(f):

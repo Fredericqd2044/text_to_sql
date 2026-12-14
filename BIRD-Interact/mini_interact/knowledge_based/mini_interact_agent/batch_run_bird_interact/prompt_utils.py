@@ -50,6 +50,10 @@ def build_initial_agent_prompt(sample_status: 'SampleStatus', budget_info: Dict,
         # [PLANPOOL-V1] course-project prompt-compliance variant (see planpool_v1.py); same tools/costs/gate.
         from batch_run_bird_interact.planpool_v1 import build_initial_prompt_v1
         initial_prompt = build_initial_prompt_v1(react_template, query_msg, budget_prompt)
+    elif method == "planpool_fixed":
+        # [PLANPOOL-FIXED] original PLANPOOL with a consistent tool interface (see planpool_fixed.py); same tools/costs/gate.
+        from batch_run_bird_interact.planpool_fixed import build_initial_prompt_fixed
+        initial_prompt = build_initial_prompt_fixed(react_template, query_msg, budget_prompt)
     elif method == "planpool":
         # [PLANPOOL] Figure 12 note, added on top of the shared base prompt (paper App. B).
         from batch_run_bird_interact.planpool import PLANPOOL_SYSTEM_NOTE

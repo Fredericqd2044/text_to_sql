@@ -1161,7 +1161,7 @@ def main():
     parser.add_argument('--db_port', type=int, default=5432, help='Database port (PostgreSQL only)')
     parser.add_argument('--user_patience_budget', type=int, default=10, help='Initial user patience budget component')
     parser.add_argument('--harness_fixes', action='store_true', help='[HARNESS-FIXES] shared fixes for all methods (see harness_fixes.py)')
-    parser.add_argument('--method', type=str, choices=['baseline', 'planpool', 'planpool_v1'], default='baseline', help='[PLANPOOL] Agent strategy: original baseline or PLANPOOL')
+    parser.add_argument('--method', type=str, choices=['baseline', 'planpool', 'planpool_v1', 'planpool_fixed'], default='baseline', help='[PLANPOOL] Agent strategy: original baseline or PLANPOOL')
 
     # Logging Configuration
     parser.add_argument('--verbose', action='store_true', help='Enable verbose logging (DEBUG level for key modules)')

@@ -47,8 +47,9 @@ PLANPOOL_ACTION_COSTS = {
     "pool_add": 0,
 }
 LOCAL_POOL_ACTIONS = ("pool_generate", "pool_view", "pool_drop", "pool_add")
-# Methods that use the pool machinery. "planpool_v1" (planpool_v1.py) changes only the prompt.
-POOL_METHODS = ("planpool", "planpool_v1")
+# Methods that use the pool machinery. "planpool_v1" (planpool_v1.py) and "planpool_fixed"
+# (planpool_fixed.py) change only the prompt.
+POOL_METHODS = ("planpool", "planpool_v1", "planpool_fixed")
 
 
 # ----------------------------------------------------------------------------- state
