@@ -10,7 +10,8 @@
 #   HARNESS_FIXES=1  pass --harness_fixes (shared fixes, harness_fixes.py) to every method
 #   CODE_TAG   label of the agent code version (default harness-fixes-v1)
 #   CODE_TREE  git tree hash BIRD-Interact/ must equal at HEAD (default: harness-fixes-v1 code); must be clean
-# Identical for both methods: agent/user models, user-sim mode+prompt, patience 6, max_turns 60,
+#   PATIENCE   user patience budget (default 6); enters only the initial budget: 6 + 2*n_ambiguities + PATIENCE
+# Identical for both methods: agent/user models, user-sim mode+prompt, patience (PATIENCE), max_turns 60,
 # action costs, evaluator, data. Each method gets PRIVATE copies of the SQLite DB folders
 # (main.py deletes/re-copies <db>.sqlite on every execute/submit; env actions inside one
 # process are sequential). Raw per-turn traces are kept; DB copies are deleted afterwards.
@@ -22,6 +23,7 @@ METHODS="${METHODS:-baseline planpool}"
 THREADS="${THREADS:-4}"; SEQUENTIAL="${SEQUENTIAL:-0}"; SELECTION="${SELECTION:-}"
 CODE_TAG="${CODE_TAG:-harness-fixes-v1}"
 CODE_TREE="${CODE_TREE:-51d69f4902c57a5fc427bfe0ffbeebe2abb15624}"
+PATIENCE="${PATIENCE:-6}"; [[ "$PATIENCE" =~ ^[0-9]+$ ]] || { echo "PATIENCE must be a non-negative integer"; exit 1; }
 HARNESS_FIXES="${HARNESS_FIXES:-0}"; HFX_ARG=""; [ "$HARNESS_FIXES" = "1" ] && HFX_ARG="--harness_fixes"
 EXP="${1:?usage: SPLIT=... bash run_batch.sh <EXP_NAME>}"
 EXP_DIR="$ROOT/runs/$SPLIT/$EXP"
@@ -73,7 +75,7 @@ code_tag=$CODE_TAG code_tree=$CODE_TREE repo_commit=$(cd "$ROOT" && git rev-pars
 agent=openrouter/qwen/qwen3.5-9b (thinking disabled)  user=openrouter/openai/gpt-6-luna
 user_sim=encoder_decoder v2 (clear query: record 'query' if present, else amb_user_query fallback)
 harness_fixes=$HARNESS_FIXES
-patience=6 max_turns=60 threads=$THREADS methods=$METHODS sequential=$SEQUENTIAL
+patience=$PATIENCE max_turns=60 threads=$THREADS methods=$METHODS sequential=$SEQUENTIAL
 dbs=$DBS
 started=$(date -u +%FT%TZ)
 CFG
@@ -89,7 +91,7 @@ run_method() {
       --mini_interact --method "$M" --start_index 0 $HFX_ARG \
       --agent_model openrouter/qwen/qwen3.5-9b --user_model openrouter/openai/gpt-6-luna \
       --user_sim_mode encoder_decoder --user_sim_prompt_version v2 \
-      --user_patience_budget 6 --max_turns 60 \
+      --user_patience_budget "$PATIENCE" --max_turns 60 \
       --num_threads "$THREADS" --user_num_threads "$THREADS" \
       --log_file "$D/experiment.log" ) > "$D/stdout.log" 2>&1 || echo "main.py exited non-zero for $M (see $D/stdout.log)"
   echo "wall_clock_seconds=$(( $(date +%s) - T0 ))" > "$D/latency.txt"

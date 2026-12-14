@@ -294,7 +294,7 @@ for sname in [k for k in ("all", "rest70") if k in SUBSETS]:
                 k = sum(int(f(m, i, "success")) for i in gi); lo, hi = wilson(k, len(gi)); accs.append(f"{k} ({k/len(gi):.2f} [{lo:.2f},{hi:.2f}])")
             diffs = []
             for m in methods:
-                if m == "baseline": continue
+                if m == "baseline" or "baseline" not in methods: continue
                 xa = [int(f(m, i, "success")) for i in gi]; xb = [int(f("baseline", i, "success")) for i in gi]
                 lo, hi = boot_diff(xa, xb); diffs.append(f"{(sum(xa)-sum(xb))/len(gi):+.2f} [{lo:+.2f},{hi:+.2f}]")
             P(f"| {lab} | {g} | {len(gi)} | " + " | ".join(accs) + " | " + " | ".join(diffs) + " |")
