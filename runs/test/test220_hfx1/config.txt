@@ -1,0 +1,14 @@
+exp=test220_hfx1 split=test
+source=mini_interact_test.jsonl sha256=19cc1cbb530fdd22b27c901d80458e35c95c5c50ebc6a4064d02b8f07c2d6fd1
+selection=<all> subset_sha256=19cc1cbb530fdd22b27c901d80458e35c95c5c50ebc6a4064d02b8f07c2d6fd1
+code_tag=harness-fixes-v1 code_tree=51d69f4902c57a5fc427bfe0ffbeebe2abb15624 repo_commit=7cbb277b8adfa26a22b444a5f5bf54371c68b4a8
+agent=openrouter/qwen/qwen3.5-9b (thinking disabled)  user=openrouter/openai/gpt-6-luna
+user_sim=encoder_decoder v2 (clear query: record 'query' if present, else amb_user_query fallback)
+harness_fixes=1
+patience=6 max_turns=60 threads=4 methods=baseline planpool planpool_v1 sequential=0
+dbs=cold_chain_pharma_compliance credit cross_db cybermarket exchange_traded_funds fake households hulushows labor_certification_applications mental news organ_transplant planets_data polar reverse_logistics robot solar virtual
+started=2026-12-13T16:06:15Z
+DEVIATION planpool: stalled 17:32-18:12 UTC in turn 16 on a runaway agent SQL query (busy_timeout did not bound execution).
+  Killed; fixed (commit 1babf20: real 30 s execution timeout + resume restores harness-fix state); resumed from end of turn 15
+  (results.turn15.backup.jsonl) with --resume. baseline and planpool_v1 ran without the execution-timeout fix.
+finished=2026-12-13T19:21:09Z
